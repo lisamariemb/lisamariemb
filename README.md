@@ -9,9 +9,9 @@ I work at the intersection of **psychology, data science and AI safety**: how AI
 - **AI safety:** 3 years evaluating and red-teaming AI systems for AI developers. I've reviewed 5,000+ model responses, including 100+ crisis and self-harm conversations. I've written rubrics and guidelines that other reviewers followed, and I've served as a senior reviewer auditing others' work.
 
 ### What I'm focused on
-- 🛡️ **Trust & safety and AI safeguards:** investigating harmful use and enforcing safety policy
-- 📏 **AI evaluation:** designing tests that check whether AI recognizes risk and responds the way a clinician would
-- ⚖️ **AI governance:** studying for the IAPP AIGP (EU AI Act, NIST AI RMF)
+- **Trust & safety and AI safeguards:** investigating harmful use and enforcing safety policy
+- **AI evaluation:** designing tests that check whether AI recognizes risk and responds the way a clinician would
+- **AI governance:** studying for the IAPP AIGP (EU AI Act, NIST AI RMF)
 
 ### Projects
 | Project | What it shows |
